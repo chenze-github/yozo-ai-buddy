@@ -1,0 +1,12 @@
+{
+  "inputs": [],
+  "servers": {
+    "office": {
+      "type": "stdio",
+      "command": "C:\\Users\\user1963\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+      "args": [
+        "C:\\Users\\user1963\\WorkBuddy\\2026-06-23-17-04-13\\mcp-office-server\\server.py"
+      ]
+    }
+  }
+}

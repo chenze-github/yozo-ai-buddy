@@ -1,0 +1,9 @@
+node_modules/
+dist/
+target/
+*.db
+.env
+.DS_Store
+*.zip
+*.7z
+*.rar

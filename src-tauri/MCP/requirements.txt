@@ -1,0 +1,9 @@
+mcp>=1.0.0
+
+# Windows 依赖
+pywin32>=305
+
+# Linux 依赖
+# 注意：pyuno 不包含在 PyPI 中，它随 LibreOffice 一起安装
+# 在 Linux 上，请先安装 LibreOffice，然后设置 PYTHONPATH 指向 LibreOffice 的 Python 库
+# 例如：export PYTHONPATH=/opt/libreoffice/program

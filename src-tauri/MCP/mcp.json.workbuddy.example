@@ -1,0 +1,15 @@
+# 在 WorkBuddy 的 MCP 配置中添加此 Server
+# 配置文件：~\.workbuddy\.mcp.json
+
+{
+  "mcpServers": {
+    "connector-proxy": { "...": "保持原有配置不变" },
+    "office": {
+      "type": "stdio",
+      "command": "C:\\Users\\user1963\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+      "args": [
+        "C:\\Users\\user1963\\WorkBuddy\\2026-06-23-17-04-13\\mcp-office-server\\server.py"
+      ]
+    }
+  }
+}
